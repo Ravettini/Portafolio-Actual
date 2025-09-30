@@ -1,0 +1,48 @@
+[
+  {
+    "id": 1,
+    "title": "Portfolio Interactivo 3D",
+    "description": "Portfolio web interactivo con temática espacial desarrollado con React Three Fiber. Navegación por scroll storytelling con efectos 3D y animaciones fluidas. Incluye modo nave espacial para exploración inmersiva.",
+    "technologies": ["React", "Three.js", "React Three Fiber", "TailwindCSS", "Framer Motion"],
+    "githubUrl": "https://github.com/ignacio-ravettini/portfolio-3d",
+    "image": "/textures/portfolio-preview.jpg",
+    "features": [
+      "Navegación 3D interactiva",
+      "Modo nave espacial con controles WASD",
+      "Animaciones con Framer Motion",
+      "Diseño responsive",
+      "Cámara libre con mouse"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Dashboard de Análisis de Datos",
+    "description": "Dashboard interactivo para visualización de datos desarrollado durante la diplomatura. Implementado con React, Chart.js y SQL Server para análisis de indicadores y métricas de negocio.",
+    "technologies": ["React", "Chart.js", "SQL Server", "JavaScript", "CSS3"],
+    "githubUrl": "https://github.com/ignacio-ravettini/dashboard-analytics",
+    "image": "/textures/dashboard-preview.jpg",
+    "features": [
+      "Visualizaciones interactivas",
+      "Filtros dinámicos",
+      "Exportación de reportes",
+      "Interfaz responsive",
+      "Integración con SQL Server"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Sistema de Gestión Educativa",
+    "description": "Sistema web para gestión de cursos y estudiantes desarrollado como proyecto final. Incluye autenticación, CRUD completo y dashboard administrativo para instituciones educativas.",
+    "technologies": ["HTML5", "CSS3", "JavaScript", "Bootstrap", "jQuery", "MongoDB"],
+    "githubUrl": "https://github.com/ignacio-ravettini/education-management",
+    "image": "/textures/education-preview.jpg",
+    "features": [
+      "Gestión de usuarios y roles",
+      "CRUD completo de entidades",
+      "Dashboard administrativo",
+      "Autenticación segura",
+      "Base de datos NoSQL con MongoDB"
+    ]
+  }
+]
+

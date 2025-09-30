@@ -1,0 +1,138 @@
+description: >
+  Portfolio web interactivo con temática espacial para Ignacio Ravettini, analista de datos y desarrollador full stack.
+  La web representa un viaje por el espacio donde el usuario pilota una nave que recorre diferentes planetas. 
+  Cada planeta corresponde a una sección: Inicio, Sobre mí, Proyectos, Datos y Contacto. 
+  El sitio es totalmente interactivo y animado, con navegación tipo scroll storytelling y efectos 3D con Three.js.
+  El diseño debe reflejar modernidad, creatividad y profesionalismo, destacando habilidades técnicas y proyectos.
+
+globs:
+  - "index.html"
+  - "src/**"
+  - "public/**"
+  - "package.json"
+  - "tailwind.config.js"
+  - "vite.config.js"
+  - "README.md"
+  - ".env.example"
+
+alwaysApply: true
+---
+
+# Lineas Generales
+
+* Crear una SPA con **React + Vite**.
+* Estilos con **TailwindCSS** (modo oscuro por defecto).
+* Escena 3D con **React Three Fiber** + **@react-three/drei**.
+* Navegación tipo **scroll storytelling**: al scrollear, la cámara se mueve a distintas posiciones mostrando planetas.
+* Fondo animado con estrellas y partículas.
+* Cada planeta representa una sección: Inicio, Sobre mí, Proyectos, Datos, Contacto.
+* Todo el contenido debe ser real y completo, sin placeholders.
+* Animaciones suaves con **Framer Motion**.
+* Responsive y optimizado para desktop y mobile.
+
+# Secciones y Contenido
+
+* **Inicio (SectionIntro)**
+  - Fondo estrellado.
+  - Texto central animado: "Hola, soy Ignacio Ravettini 🚀".
+  - Subtexto: "Analista de Datos & Desarrollador Full Stack".
+  - Botón "Comenzar el viaje" que scrollea a la siguiente sección.
+
+* **Sobre mí (SectionAbout)**
+  - Planeta azul (tipo Tierra).
+  - Texto:
+    "Soy un analista de datos y desarrollador full stack actualmente trabajando en el GCBA. 
+     Cuento con experiencia en desarrollo web, análisis de datos, y fui docente de informática.
+     Me apasiona combinar datos, tecnología y diseño para crear soluciones innovadoras."
+  - Skills flotando en órbita: JavaScript, Python, SQL, React, Node.js, Power BI, Docker.
+
+* **Proyectos (SectionProjects)**
+  - Planeta con lunas orbitando, cada luna = proyecto.
+  - Proyectos:
+    1. "Dashboard de Datos GCBA" - React + Chart.js + PostgreSQL.
+    2. "Gestor de Archivos Web" - Node.js + Express + Sequelize + PostgreSQL.
+    3. "Portfolio Interactivo" - React Three Fiber + Tailwind.
+  - Cada luna clickeable abre un modal con descripción y link a GitHub.
+
+* **Datos (SectionData)**
+  - Planeta de cristal.
+  - Visualizaciones interactivas (con Chart.js o D3.js):
+    - Gráfico de barras: habilidades por nivel (JavaScript, Python, SQL...).
+    - Gráfico circular: distribución de tiempo entre análisis, desarrollo y docencia.
+    - Línea de tiempo de experiencia profesional.
+
+* **Contacto (SectionContact)**
+  - Planeta metálico.
+  - Formulario con nombre, email, mensaje.
+  - Integrado con **EmailJS**.
+  - Links a redes:
+    - LinkedIn: https://www.linkedin.com/in/ignacio-ravettini-novellino/
+    - GitHub: https://github.com/
+  - Mensaje final: "Gracias por visitar mi universo 👨‍🚀✨".
+
+# Estructura del proyecto
+
+/src
+  /components
+    Navbar.jsx
+    Planet.jsx
+    Spaceship.jsx
+    SectionIntro.jsx
+    SectionAbout.jsx
+    SectionProjects.jsx
+    SectionData.jsx
+    SectionContact.jsx
+    Modal.jsx
+  /scenes
+    UniverseScene.jsx
+  /data
+    projects.json
+  /styles
+    globals.css
+  App.jsx
+  main.jsx
+
+/public
+  /textures
+  /models
+  favicon.ico
+
+# Tecnologías
+
+* React 18 + Vite
+* TailwindCSS
+* React Three Fiber + Drei
+* Framer Motion
+* Chart.js
+* EmailJS
+
+# Reglas de implementación
+
+* Implementar movimiento de cámara sincronizado con scroll (scroll storytelling).
+* Fondo dinámico de estrellas.
+* Cada planeta visible con rotación lenta y tooltip de sección.
+* Navbar fija con scroll suave.
+* Formulario funcional con EmailJS.
+* Cargar proyectos desde `/data/projects.json`.
+* No dejar contenido vacío: incluir texto real y ejemplos de proyectos.
+
+# Scripts npm
+
+* `npm run dev` → desarrollo
+* `npm run build` → build producción
+* `npm run preview` → preview local
+
+# Variables de entorno (.env.example)
+
+VITE_EMAILJS_SERVICE_ID=
+VITE_EMAILJS_TEMPLATE_ID=
+VITE_EMAILJS_PUBLIC_KEY=
+
+# Entregable
+
+* SPA completa, 3D interactiva, con secciones completas.
+* Navegación por scroll entre planetas.
+* Animaciones suaves.
+* Responsive.
+* Código limpio y modular.
+* README con instrucciones de instalación y despliegue.
